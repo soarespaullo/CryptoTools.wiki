@@ -1,7 +1,3 @@
-# 🛠️ Montar Automaticamente no Boot — LUKS sem LVM
-
----
-
 ### 🔓 Abrir a partição criptografada
 
 ```
