@@ -3,7 +3,7 @@
 Use `lsblk` ou `fdisk -l` para identificar o disco ou partição:
 
 ```
-lsblk
+# lsblk
 ```
 
 -  Exemplo: `/dev/sdX` (substitua pelo seu dispositivo real)
