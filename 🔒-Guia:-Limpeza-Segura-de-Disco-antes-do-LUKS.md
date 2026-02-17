@@ -25,6 +25,7 @@ Antes de aplicar criptografia com `cryptsetup luksFormat`, é recomendado limpar
 
 ⚠️ Não use **dd** ou **shred** em SSDs — isso causa desgaste desnecessário.
 
+
 ### Métodos recomendados
 
 - Descartar blocos (TRIM):
