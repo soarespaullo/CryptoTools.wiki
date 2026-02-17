@@ -9,7 +9,7 @@ Antes de aplicar criptografia com `cryptsetup luksFormat`, é recomendado limpar
 ```
 # dd if=/dev/zero of=/dev/sdX bs=1M status=progress
 ```
-- Sobrescrever com dados aleatórios (lento, mas seguro):
+- Sobrescrever com dados aleatórios (lento, mas completo):
 
 ```
 # dd if=/dev/urandom of=/dev/sdX bs=1M status=progress
