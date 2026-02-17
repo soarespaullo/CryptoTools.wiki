@@ -13,6 +13,7 @@ A criptografia de disco é uma técnica essencial para proteger dados sensíveis
 ## 📦 O que você encontrará neste repositório
 
 - 🔐 Como criar volumes criptografados com `cryptsetup` e LUKS
+- 🔒 Limpeza Segura de Disco antes do LUKS
 - 🔐 Como criptografar arquivos individuais usando LUKS2 + loopback
 - 🛠️ Como montar volumes automaticamente no boot (sem LVM)
 - 🧠 Dicas avançadas para segurança, automação e recuperação
