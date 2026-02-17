@@ -12,7 +12,7 @@ lsblk
 ## 🧨 Inicializar o volume com LUKS
 
 ```
-# cryptsetup -y -v luksFormat /dev/sdX
+# cryptsetup -y -v luksFormat /dev/sdX --label "kRypt0"
 ```
 
 ## 🔓 Abrir o volume criptografado
@@ -26,7 +26,7 @@ lsblk
 ## 🧱 Criar sistema de arquivos
 
 ```
-# mkfs.ntfs -L backup /dev/mapper/backup
+# mkfs.ntfs -f -L backup /dev/mapper/backup
 ```
 
 - `-L backup`: define o nome (`label`) do volume como **backup**
