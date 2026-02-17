@@ -21,16 +21,17 @@ lsblk
 # cryptsetup luksOpen /dev/sdX kRypt0
 ```
 
-- `backup` será o nome do mapeamento em `/dev/mapper/kRypt0`
+- `kRypt0` será o nome do mapeamento em `/dev/mapper/kRypt0`
 
 ## 🧱 Criar sistema de arquivos
 
 ```
-# mkfs.ntfs -f -L backup /dev/mapper/kRypt0
+# mkfs.ntfs -f -L kRypt0 /dev/mapper/kRypt0
 ```
 
 - `-L kRypt0`: define o nome (`label`) do volume como **kRypt0**
 -  Você pode usar outros tipos de sistema de arquivos: `ext4`, `xfs`, `btrfs`, etc.
+
 ## 📁 Criar ponto de montagem
 
 ```
