@@ -1,4 +1,4 @@
-## 🔍 Identificar o HD
+### 🔍 Identificar o HD
 
 Use `lsblk` para identificar o disco correto com base no tamanho:
 
@@ -10,13 +10,13 @@ Exemplo: `/dev/sdX` (substitua pelo seu dispositivo real)
 * ⚠️ **Atenção:** Esses comandos são destrutivos e apagarão os dados do disco!
 * 🧼 **Zero Fill** Controlado (Limpeza Rápida)
 
-Apaga a tabela de partições e assinaturas antigas gravando zeros nos primeiros 400MB:
+Apaga a tabela de partições e assinaturas antigas gravando zeros nos primeiros `400MB`:
 
 ```
 dd if=/dev/zero of=/dev/sdX bs=4M count=100 status=progress
 ```
 
-🗺️ Criar a Nova Estrutura (cfdisk)
+### 🗺️ Criar a Nova Estrutura (cfdisk)
 
 Abra o gerenciador visual para criar a partição:
 
@@ -32,20 +32,22 @@ cfdisk /dev/sdX
 
 * Sair: Selecione [ Quit ].
 
-Formate a nova partição criada (ex: `/dev/sdX1`) aplicando uma etiqueta e o modo rápido:
+## ⚡ Formatação Rápida
 
+* Formate a nova partição criada (ex: `/dev/sdX1`) aplicando uma etiqueta e o modo rápido:
 
-Para uso no Linux (EXT4 Rápido):
+🐧 Para uso no Linux (EXT4 Rápido):
 
 ```
 mkfs.ext4 -F -L "MEU_HD" /dev/sdX1
 ```
-Para uso no Windows (NTFS Rápido):
+
+🪟 Para uso no Windows (NTFS Rápido):
 
 ```
 mkfs.ntfs -Q -L "MEU_HD" /dev/sdX1
 ```
-### Para compatibilidade geral/Pen drives (FAT32 Rápido):
+💾 Para compatibilidade geral/Pen drives (FAT32 Rápido):
 
 ```
 mkfs.vfat -F 32 -n "MEU_HD" /dev/sdX1
