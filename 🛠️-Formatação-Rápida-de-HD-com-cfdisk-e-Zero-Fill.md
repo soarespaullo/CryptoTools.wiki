@@ -24,13 +24,13 @@ Abra o gerenciador visual para criar a partição:
 cfdisk /dev/sdX
 ```
 
-* Select label type: Escolha gpt (moderno) ou dos (MBR antigo).
+* Select label type: Escolha **(GPT Moderno)** ou **(MBR antigo)**.
 
-* Criar partição: Vá em [ New ], defina o tamanho e dê Enter.
+* Criar partição: Vá em **[ New ]**, defina o tamanho e dê Enter.
 
-* Salvar: Vá em [ Write ], digite yes e confirme.
+* Salvar: Vá em **[ Write ]**, digite **yes** e confirme.
 
-* Sair: Selecione [ Quit ].
+* Sair: Selecione **[ Quit ]**.
 
 ## ⚡ Formatação Rápida
 
@@ -53,4 +53,4 @@ mkfs.ntfs -Q -L "MEU_HD" /dev/sdX1
 mkfs.vfat -F 32 -n "MEU_HD" /dev/sdX1
 ```
 
-### 🏁 Pronto! O disco foi limpo, particionado e formatado com sucesso.
+🏁 Pronto! O disco foi limpo, particionado e formatado com sucesso.
